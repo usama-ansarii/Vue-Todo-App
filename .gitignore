@@ -1,0 +1,18 @@
+# Python / Backend
+/backend/venv
+/backend/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+/backend/.env
+
+# Node / Frontend
+/frontend/node_modules
+/frontend/dist
+/frontend/.env
+/frontend/package-lock.json
+/frontend/yarn.lock
+
+# System / OS files
+.DS_Store
+Thumbs.db
